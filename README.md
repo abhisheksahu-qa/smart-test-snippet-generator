@@ -1,3 +1,4 @@
+![Smart Test Snippet Generator Banner](https://raw.githubusercontent.com/abhisheksahu-qa/smart-test-snippet-generator/main/images/banner.png)
 ![Smart Test Snippet Generator Banner](images/banner.png)
 # Smart Test Snippet Generator
 
