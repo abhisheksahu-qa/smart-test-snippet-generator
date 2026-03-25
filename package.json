@@ -1,0 +1,37 @@
+{
+  "name": "smart-test-snippet-generator",
+  "displayName": "Smart Test Snippet Generator",
+  "description": "Generate smart Playwright test snippets",
+  "version": "0.0.2",
+  "publisher": "abhisheksahu-qa",
+  "icon": "images/icon.png",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abhisheksahu-qa/smart-test-snippet-generator.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [
+    "onCommand:smartSnippet.generate"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "smartSnippet.generate",
+        "title": "Generate Smart Snippet"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/vscode": "^1.85.0"
+  }
+}
