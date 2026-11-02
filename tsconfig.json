@@ -3,10 +3,20 @@
     "module": "commonjs",
     "target": "ES2020",
     "outDir": "out",
-    "lib": ["ES2020"],
+    "lib": [
+      "ES2020"
+    ],
     "sourceMap": true,
     "rootDir": "src",
     "strict": true
   },
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules",
+    "out",
+    "test",
+    "examples"
+  ],
+  "include": [
+    "src/**/*.ts"
+  ]
 }

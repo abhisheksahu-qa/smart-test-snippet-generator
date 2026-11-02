@@ -1,37 +1,65 @@
 {
   "name": "smart-test-snippet-generator",
   "displayName": "Smart Test Snippet Generator",
-  "description": "Generate smart Playwright test snippets",
-  "version": "0.0.2",
+  "description": "Generate readable Playwright snippets and discover potential missing validation tests from local HTML forms",
+  "version": "0.1.0",
   "publisher": "abhisheksahu-qa",
   "icon": "images/icon.png",
-  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/abhisheksahu-qa/smart-test-snippet-generator.git"
   },
+  "license": "MIT",
+  "keywords": [
+    "playwright",
+    "typescript",
+    "testing",
+    "automation",
+    "snippets",
+    "qa",
+    "test-gaps",
+    "negative-testing",
+    "boundary-testing"
+  ],
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Other"],
+  "categories": [
+    "Testing"
+  ],
   "activationEvents": [
-    "onCommand:smartSnippet.generate"
+    "onCommand:smartSnippet.generate",
+    "onCommand:smartSnippet.findGaps"
   ],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
       {
         "command": "smartSnippet.generate",
-        "title": "Generate Smart Snippet"
+        "title": "Generate Smart Snippet",
+        "category": "Smart Snippet"
+      },
+      {
+        "command": "smartSnippet.findGaps",
+        "title": "Find Potential Test Gaps",
+        "category": "Smart Snippet"
       }
     ]
   },
   "scripts": {
     "compile": "tsc -p ./",
-    "watch": "tsc -watch -p ./"
+    "watch": "tsc -watch -p ./",
+    "test": "node --test test/*.test.js",
+    "vscode:prepublish": "npm run compile",
+    "package": "vsce package"
   },
   "devDependencies": {
-    "typescript": "^5.3.3",
-    "@types/vscode": "^1.85.0"
+    "@playwright/test": "^1.64.1",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  },
+  "homepage": "https://github.com/abhisheksahu-qa/smart-test-snippet-generator",
+  "bugs": {
+    "url": "https://github.com/abhisheksahu-qa/smart-test-snippet-generator/issues"
   }
 }

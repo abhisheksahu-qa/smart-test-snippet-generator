@@ -1,0 +1,11 @@
+node_modules/**
+.vscode-test/**
+test/**
+examples/**
+*.vsix
+*.zip
+.git/**
+.vscode/**
+**/*.ts
+!**/*.d.ts
+*.map
